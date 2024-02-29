@@ -2,7 +2,9 @@ ObsSnazControl uses the following third party componets:
 
 - [obs-websocket-dotnet](https://www.nuget.org/packages/obs-websocket-dotnet)
 
-# obs-websocket-dotnet
+# Licences applicable to thrid-party components
+
+## obs-websocket-dotnet
 `obs-websocket-dotnet` is licenced under the following licence conditions:
 
 > MIT License
