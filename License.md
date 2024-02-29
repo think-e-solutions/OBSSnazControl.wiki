@@ -1,4 +1,4 @@
-# Licence
+# License
 ObsSnazControl uses the following third party componets:
 
 - [obs-websocket-dotnet](https://www.nuget.org/packages/obs-websocket-dotnet)
